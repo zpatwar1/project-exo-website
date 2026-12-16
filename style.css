@@ -470,3 +470,98 @@ nav a:focus-visible {
     font-weight: 500;
     line-height: 1.8;
 }
+
+/* CORE COMBAT SYSTEMS */
+
+.section-intro {
+    max-width: 850px;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.section-label {
+    margin-top: 40px;
+    margin-bottom: 20px;
+
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.feature-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.feature-card {
+    position: relative;
+
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 26px;
+
+    transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.feature-card:hover {
+    border-color: var(--cyan);
+    background: #1d2b34;
+}
+
+.feature-number {
+    display: block;
+
+    color: var(--orange);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.feature-card h3 {
+    color: var(--cyan);
+    font-size: 17px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Override the previous combat panel layout */
+
+#combat > .panel {
+    display: block;
+    width: 100%;
+    margin-left: 0;
+    min-height: 0;
+}
+
+/* RESPONSIVE FEATURE GRID */
+
+@media (max-width: 1000px) {
+
+    .feature-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
