@@ -565,3 +565,8 @@ nav a:focus-visible {
     }
 
 }
+
+#combat > .panel:last-child {
+    margin-left: 0;
+    width: 100%;
+}
