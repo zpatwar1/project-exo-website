@@ -365,3 +365,108 @@ footer {
     z-index: 2;
 }
 
+/* PORTFOLIO HERO REFINEMENT */
+
+.hero {
+    max-width: none;
+}
+
+.hero .developer-credit {
+    font-size: 14px;
+    color: var(--text);
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 24px;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+
+    border: 1px solid var(--border);
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.button-primary {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: var(--background);
+}
+
+.button-primary:hover {
+    background: #f29460;
+    border-color: #f29460;
+}
+
+.button-secondary {
+    background: rgba(17, 26, 33, 0.85);
+    color: var(--cyan);
+}
+
+.button-secondary:hover {
+    border-color: var(--cyan);
+    background: var(--panel);
+}
+
+.button:focus-visible,
+nav a:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 4px;
+}
+
+@media (max-width: 650px) {
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 9vw, 48px);
+    }
+
+}
+
+/* DESIGN PHILOSOPHY */
+
+.philosophy-panel {
+    border-left: 4px solid var(--orange);
+    background: #10191f;
+}
+
+.philosophy-panel p {
+    color: var(--text);
+    font-size: clamp(18px, 2vw, 24px);
+    font-weight: 500;
+    line-height: 1.8;
+}
