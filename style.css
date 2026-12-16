@@ -322,19 +322,6 @@ footer {
     border-top: 1px solid var(--border);
 }
 
-@media (min-width: 800px) {
-    #combat .panel {
-        display: inline-block;
-        vertical-align: top;
-        width: calc(50% - 18px);
-        min-height: 170px;
-    }
-
-    #combat .panel:last-child {
-        margin-left: 30px;
-    }
-}
-
 
 /* HERO TRANSMISSION EFFECT */
 
