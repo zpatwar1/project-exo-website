@@ -570,3 +570,70 @@ nav a:focus-visible {
     margin-left: 0;
     width: 100%;
 }
+
+/* TECHNICAL ARCHITECTURE */
+
+.tech-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+.tech-item {
+    background: #10191f;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--cyan);
+
+    padding: 24px 20px;
+}
+
+.tech-item span {
+    display: block;
+
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+.tech-item strong {
+    display: block;
+
+    color: var(--text);
+    font-size: 18px;
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+}
+
+.contribution-list {
+    color: var(--muted);
+    padding-left: 22px;
+    line-height: 2;
+}
+
+.contribution-list li::marker {
+    color: var(--cyan);
+}
+
+@media (max-width: 1000px) {
+
+    .tech-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .tech-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
