@@ -733,3 +733,64 @@ nav a:focus-visible {
     }
 
 }
+
+/* DOWNLOAD AND RELEASE INFORMATION */
+
+.download-panel {
+    background: #10191f;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--orange);
+
+    padding: 36px;
+    margin-top: 30px;
+}
+
+.download-panel h3 {
+    color: var(--text);
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin-top: 0;
+}
+
+.download-panel p {
+    max-width: 750px;
+    color: var(--muted);
+}
+
+.download-panel .hero-data {
+    margin: 25px 0;
+}
+
+.download-panel .button {
+    margin-bottom: 12px;
+}
+
+/* PROJECT CREDITS */
+
+.credits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.credits-grid .panel {
+    margin-top: 0;
+}
+
+.disclosure-panel {
+    border-left: 4px solid var(--cyan);
+}
+
+/* RESPONSIVE DOWNLOAD SECTION */
+
+@media (max-width: 650px) {
+
+    .download-panel {
+        padding: 24px;
+    }
+
+    .credits-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
