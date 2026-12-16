@@ -624,3 +624,112 @@ nav a:focus-visible {
     }
 
 }
+
+/* EXTERNAL PLAYTESTING */
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.metric-card {
+    background: #10191f;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--orange);
+    padding: 26px 20px;
+}
+
+.metric-card strong {
+    display: block;
+    color: var(--cyan);
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.metric-card span {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.data-note {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+/* PLAYTEST FEEDBACK TABLE */
+
+.feedback-table-wrapper {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+}
+
+.feedback-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--panel);
+    font-size: 14px;
+    text-align: left;
+}
+
+.feedback-table th {
+    background: #10191f;
+    color: var(--cyan);
+    padding: 18px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.feedback-table td {
+    padding: 18px;
+    border-top: 1px solid var(--border);
+    color: var(--text);
+}
+
+.feedback-table tbody tr:hover {
+    background: #1d2b34;
+}
+
+.feedback-table .status-complete {
+    color: #83c6a0;
+    font-weight: 600;
+}
+
+.feedback-table .status-planned {
+    color: var(--orange);
+    font-weight: 600;
+}
+
+/* RESPONSIVE PLAYTESTING LAYOUT */
+
+@media (max-width: 1000px) {
+
+    .metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .metric-card {
+        padding: 20px 14px;
+    }
+
+    .metric-card strong {
+        font-size: 32px;
+    }
+
+    .feedback-table {
+        min-width: 540px;
+    }
+
+}
