@@ -288,19 +288,222 @@
 
 </section>
         
-        <section id="development">
-            <h2>Development Status</h2>
+<section id="development">
 
-            <div class="panel">
-                <h3>Combat Prototype</h3>
-                <p>
-                    Project Exo is currently in active
-                    development using Godot 4.
-                    Work is focused on refining the
-                    visual combat prototype.
-                </p>
-            </div>
-        </section>
+    <h2>Behind the Machine</h2>
+
+    <p class="section-intro">
+        Project Exo is independently designed and
+        programmed in Godot 4 using GDScript.
+        Development emphasizes modular systems,
+        reusable components, and data-driven
+        gameplay architecture.
+    </p>
+
+    <div class="section-label">
+        TECHNICAL ENVIRONMENT
+    </div>
+
+    <div class="tech-grid">
+
+        <div class="tech-item">
+            <span>ENGINE</span>
+            <strong>Godot 4</strong>
+        </div>
+
+        <div class="tech-item">
+            <span>LANGUAGE</span>
+            <strong>GDScript</strong>
+        </div>
+
+        <div class="tech-item">
+            <span>RENDERING</span>
+            <strong>2.5D / SubViewport</strong>
+        </div>
+
+        <div class="tech-item">
+            <span>PLATFORM</span>
+            <strong>Windows x64</strong>
+        </div>
+
+    </div>
+
+    <div class="section-label">
+        SYSTEM ARCHITECTURE
+    </div>
+
+    <div class="feature-grid">
+
+        <article class="feature-card">
+
+            <span class="feature-number">01</span>
+
+            <h3>Resource-Driven Design</h3>
+
+            <p>
+                Custom Godot Resources define Frames,
+                Weapons, Modules, Skills, Enemies,
+                and boss phases. Gameplay data is
+                separated from execution logic to
+                support future content expansion.
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <span class="feature-number">02</span>
+
+            <h3>Combat State Management</h3>
+
+            <p>
+                Individual party member states track
+                health, Action Gauges, defensive states,
+                equipment, and combat attributes.
+                The battle controller coordinates
+                transitions between combat events.
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <span class="feature-number">03</span>
+
+            <h3>Action Scheduling</h3>
+
+            <p>
+                Independent Action Gauges determine
+                character readiness. Queued commands
+                are resolved through an Initiative-based
+                execution system supporting coordinated
+                multi-character attacks.
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <span class="feature-number">04</span>
+
+            <h3>Rendering Architecture</h3>
+
+            <p>
+                A low-resolution 3D SubViewport
+                creates the retro battlefield aesthetic,
+                while a separately rendered interface
+                preserves text and HUD readability
+                across display resolutions.
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <span class="feature-number">05</span>
+
+            <h3>Persistent Session State</h3>
+
+            <p>
+                Global progression management preserves
+                character levels, Frame proficiency,
+                and equipment selections across scene
+                transitions and repeated encounters
+                during the application session.
+            </p>
+
+        </article>
+
+        <article class="feature-card">
+
+            <span class="feature-number">06</span>
+
+            <h3>Event-Based Audio</h3>
+
+            <p>
+                Combat events trigger independent
+                sound effect playback. Separate audio
+                buses provide control over music and
+                combat feedback, with soundtrack playback
+                synchronized to the encounter lifecycle.
+            </p>
+
+        </article>
+
+    </div>
+
+    <div class="panel">
+
+        <h3>My Contributions</h3>
+
+        <p>
+            As the primary developer of Project Exo,
+            I designed the combat rules, implemented
+            gameplay systems, structured the resource
+            architecture, developed the interface,
+            integrated audiovisual assets, and conducted
+            iterative testing and balancing.
+        </p>
+
+        <ul class="contribution-list">
+
+            <li>
+                Combat system design and gameplay programming
+            </li>
+
+            <li>
+                Character state and action queue management
+            </li>
+
+            <li>
+                Equipment and progression architecture
+            </li>
+
+            <li>
+                Enemy behavior and multi-phase encounters
+            </li>
+
+            <li>
+                UI implementation and input handling
+            </li>
+
+            <li>
+                Rendering and audio integration
+            </li>
+
+            <li>
+                External playtesting and regression testing
+            </li>
+
+            <li>
+                Standalone Windows build distribution
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="panel">
+
+        <h3>Development Methodology</h3>
+
+        <p>
+            Development follows an incremental checkpoint
+            workflow. Individual systems are implemented,
+            tested, integrated, and regression-tested
+            before subsequent features are introduced.
+        </p>
+
+        <p>
+            This approach supported the transition from
+            an experimental combat prototype to a
+            standalone, externally playtested game
+            demonstration.
+        </p>
+
+    </div>
+
+</section>
     </main>
 
     <footer>
